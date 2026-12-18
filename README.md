@@ -14,6 +14,8 @@ The whole game is one file: `public/index.html`. There is no build step.
 | Slam, RKO, throw | Slam | C |
 | Stomp | Stomp | V |
 | Carry, stuff in locker, swirly | Carry | B |
+| Block (hold) | Block | Shift |
+| Dodge | Dodge | Space |
 | Switch camera | White button | Q |
 | Drink a Zap cola | Zap button | E |
 | Menu | Menu | M |
