@@ -8,10 +8,17 @@ The whole game is one file: `public/index.html`. There is no build step.
 
 | Action | Phone | Keyboard |
 | --- | --- | --- |
-| Move | Left stick | WASD or arrows |
-| Punch, kick, slam, stomp | Buttons | J, K, L, ; |
-| Switch camera | White button | V |
-| Menu (shop, bag, style) | Menu button | M |
+| Move | Left stick | Arrows or WASD |
+| Punch | Punch | Z |
+| Kick | Kick | X |
+| Slam, RKO, throw | Slam | C |
+| Stomp | Stomp | V |
+| Carry, stuff in locker, swirly | Carry | B |
+| Switch camera | White button | Q |
+| Drink a Zap cola | Zap button | E |
+| Menu | Menu | M |
+
+All characters are made up.
 
 ## Putting it online with Cloudflare
 
