@@ -20,7 +20,11 @@ The whole game is one file: `public/index.html`. There is no build step.
 | Drink a Zap cola | Zap button | E |
 | Menu | Menu | M |
 
-All characters are made up.
+## The map
+
+The school is one building in a small city: a parking lot, downtown shops, Village Park, a lake and the Lake Village neighborhood. Leave through the front doors at the east end of the hallway or the back of the gym.
+
+All characters and places are made up.
 
 ## Putting it online with Cloudflare
 
